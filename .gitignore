@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# Logs
+*.log
+
+# Data/Media (Large files)
+fotos/
+*.zip
+*.pdf
+*.html
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Config
+.env
